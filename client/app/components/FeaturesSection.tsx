@@ -53,7 +53,7 @@ const standardFeatures = [
   {
     icon: FileText,
     title: 'Secure Health Records',
-    description: 'A centralized, HIPAA-compliant vault for all your lab reports and medical history.',
+    description: 'A centralized, encrypted vault for all your lab reports and medical history.',
     href: '/dashboard',
   },
 ]

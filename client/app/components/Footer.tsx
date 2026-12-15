@@ -17,7 +17,6 @@ const footerLinks = {
   Legal: [
     { label: 'Privacy Policy', href: '/privacy' },
     { label: 'Terms of Service', href: '/terms' },
-    { label: 'HIPAA Notice', href: '/hipaa' },
     { label: 'Security', href: '/security' },
   ],
   Support: [
@@ -80,7 +79,7 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-2 text-sm text-slate-500">
             <Shield className="w-4 h-4 text-[#0D9488]" />
-            HIPAA Compliant • SOC 2 Certified • 256-bit Encryption
+            Portfolio project • Demo data only
           </div>
         </div>
       </div>

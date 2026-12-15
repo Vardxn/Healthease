@@ -18,8 +18,8 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   title: 'HealthEase | AI-Powered Healthcare & Diagnostics Platform',
-  description: 'Scan prescriptions with AI OCR, track vitals, manage medications, and consult with Dr. AI. HIPAA-compliant healthcare platform for patients and providers.',
-  keywords: 'healthcare, AI, prescription scanner, vitals tracker, telehealth, HIPAA',
+  description: 'Scan prescriptions with AI OCR, track vitals, manage medications, and consult with Dr. AI. A portfolio healthcare platform for patients and providers.',
+  keywords: 'healthcare, AI, prescription scanner, vitals tracker, telehealth',
   authors: [{ name: 'HealthEase' }],
   openGraph: {
     title: 'HealthEase — Your AI Health Companion',

@@ -23,7 +23,7 @@ export function CTASection() {
           <div className="relative z-10">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm font-medium mb-6">
               <Shield className="w-4 h-4" />
-              HIPAA Compliant & End-to-End Encrypted
+              Built with encryption and role-based access
             </div>
             <h2 className="font-[family-name:var(--font-heading)] text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
               Ready to Take Control of Your Health?

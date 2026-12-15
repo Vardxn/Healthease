@@ -1,7 +1,5 @@
 import { Navbar } from '@/app/components/Navbar'
-import { StatsSection } from '@/app/components/StatsSection'
 import { HowItWorks } from '@/app/components/HowItWorks'
-import { TestimonialsSection } from '@/app/components/TestimonialsSection'
 import { CTASection } from '@/app/components/CTASection'
 import { Footer } from '@/app/components/Footer'
 
@@ -19,9 +17,7 @@ export default function AboutPage() {
           </p>
         </div>
       </div>
-      <StatsSection />
       <HowItWorks />
-      <TestimonialsSection />
       <CTASection />
       <Footer />
     </main>

@@ -32,15 +32,15 @@ export function HeroSection() {
             <div className="flex flex-wrap items-center gap-3 mb-6">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0D9488]/10 text-[#0D9488] text-xs font-semibold backdrop-blur-md">
                 <Shield className="w-3.5 h-3.5" />
-                HIPAA Compliant
+                Encrypted Records
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 text-xs font-semibold backdrop-blur-md">
                 <Lock className="w-3.5 h-3.5" />
-                SOC 2 Certified
+                Role-Based Access
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 text-xs font-semibold backdrop-blur-md">
                 <Clock className="w-3.5 h-3.5" />
-                24/7 Support
+                AI Clinical Scribe
               </span>
             </div>
 
@@ -79,7 +79,7 @@ export function HeroSection() {
                   ))}
                 </div>
                 <p className="text-sm text-slate-600 dark:text-slate-400">
-                  <span className="font-semibold text-slate-900 dark:text-white">4.9/5</span> from 2,000+ patients
+                  <span className="font-semibold text-slate-900 dark:text-white">Portfolio project</span> · demo data only
                 </p>
               </div>
             </div>
