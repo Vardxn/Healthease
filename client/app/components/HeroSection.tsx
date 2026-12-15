@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Link from 'next/link'
-import { ArrowRight, Play, Shield, Lock, Clock, Star } from 'lucide-react'
+import { ArrowRight, Play, Shield, Lock, Clock } from 'lucide-react'
 
 
 export function HeroSection() {
@@ -73,11 +73,6 @@ export function HeroSection() {
                 ))}
               </div>
               <div>
-                <div className="flex items-center gap-1 mb-0.5">
-                  {[1,2,3,4,5].map((i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                  ))}
-                </div>
                 <p className="text-sm text-slate-600 dark:text-slate-400">
                   <span className="font-semibold text-slate-900 dark:text-white">Portfolio project</span> · demo data only
                 </p>
